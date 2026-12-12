@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Long-Tail Token Research Explainer — Demo</title></head>
+<body>
+<h1>Long-Tail Token Research Explainer Agent</h1>
+<p>Enter a CoinGecko coin ID and your own CoinGecko API key to generate a
+live research brief. The key is used only for that request, in your browser,
+and is never stored or sent anywhere except CoinGecko. Without a key, the
+sample brief below shows the exact output format. Research and explanation
+only — no trading, no predictions, no recommendations.</p>
+<label>CoinGecko coin ID <input id="coin" placeholder="e.g. solana"></label>
+<label>Plan
+  <select id="plan">
+    <option value="analyst">Analyst / Pro</option>
+    <option value="demo">Demo</option>
+  </select>
+</label>
+<label>API key <input id="key" type="password" autocomplete="off"></label>
+<button id="run">Generate live brief</button>
+<p id="status"></p>
+<pre id="brief"></pre>
+<script src="app.js"></script>
+</body>
+</html>
